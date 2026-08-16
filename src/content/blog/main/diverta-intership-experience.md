@@ -48,7 +48,7 @@ I got prepared for the internship as much as possible, learning about stacks and
 **July 3rd** was the day, the plane took off, I was seeing building getting smaller, lights getting dimmer, feeling the pressure change, still can't believe I made it up to this point.
 
 <figure class="image">
-  <img src="../../../../public/images/diverta_plane_img.jpeg" alt="Plane taking off" width="400" />
+  <img src="/images/diverta_plane_img.jpeg" alt="Plane taking off" width="400" />
   <figcaption>Plane taking off from Egypt, it was an amazing feeling.</figcaption>
 </figure>
 
@@ -59,7 +59,7 @@ Landing in Japan and hearing people speaking Japanese (I can recongize it as I'm
 Started to discover the city quiet early, Japan is so different than Egypt in all aspects, I was learning a lot about the culture, the people, the food, the transport (and got lost multiple of times), great architecture, and the way of life. Not to mention the amazing nature everywhere, full of greens. my eyes were hardly rendering the beauty of the city.
 
 <figure class="image">
-  <img src="../../../../public/images/diverta_shinjuku_geyon.jpeg" alt="Shinjuku Geyon view"  />
+  <img src="/images/diverta_shinjuku_geyon.jpeg" alt="Shinjuku Geyon view"  />
   <figcaption>Shinjuku Geyon park, one of the first places I visited in Tokyo, astonishing trees everywhere and lots of greens.</figcaption>
 </figure>
 
